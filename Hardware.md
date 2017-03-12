@@ -1,5 +1,3 @@
-[[https://github.com/nharmon/bogie-five/blob/master/photos/bogie_five1.jpg]]
-
 ## Major Components
 
 * [Bogie Runt Rover Platform](https://www.servocity.com/bogie)

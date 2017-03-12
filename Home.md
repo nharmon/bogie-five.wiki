@@ -1,1 +1,1 @@
-Welcome to the bogie-five wiki!
+The Bogie-Five Rover is a home-built robotic rover that is controlled by a Raspberry Pi computer. "Bogie" refers to the [rocker-bogie suspension](https://en.wikipedia.org/wiki/Rocker-bogie) system that the platform uses.

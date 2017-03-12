@@ -1,7 +1,3 @@
-# Hardware Build
-
-This page contains details about the hardware build of the rover.
-
 [[https://github.com/nharmon/bogie-five/blob/master/photos/bogie_five1.jpg]]
 
 ## Major Components
